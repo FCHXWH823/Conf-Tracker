@@ -967,7 +967,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fpga-2028-1-rebuttal_deadline@conf-tracker
 DTSTAMP:20000101T000000Z
-DTSTART:20271126T115959Z
+DTSTART:20271128T115959Z
 DURATION:PT1H
 SUMMARY:FPGA 2028 Rebuttal deadline (estimated)
 DESCRIPTION:ACM/SIGDA International Symposium on Field-Programmable Gate Arrays\nTimezone: UTC-12

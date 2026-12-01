@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-23T00:44:51Z",
+ "updated_at": "2026-12-01T00:58:49Z",
  "source": "https://github.com/ccfddl/ccf-deadlines",
  "conferences": [
   {
@@ -1563,7 +1563,7 @@
     {
      "key": "rebuttal_deadline",
      "label": "Rebuttal",
-     "time": "2027-11-26T11:59:59Z",
+     "time": "2027-11-28T11:59:59Z",
      "round": 1,
      "estimated": true
     },
