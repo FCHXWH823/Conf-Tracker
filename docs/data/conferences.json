@@ -1,69 +1,7 @@
 {
- "updated_at": "2026-12-01T00:58:49Z",
+ "updated_at": "2026-12-02T12:38:12Z",
  "source": "https://github.com/ccfddl/ccf-deadlines",
  "conferences": [
-  {
-   "id": "ics",
-   "title": "ICS",
-   "description": "ACM International Conference on Supercomputing",
-   "category": "Architecture",
-   "tier": "notable",
-   "rank": {
-    "ccf": "B",
-    "core": "A",
-    "thcpl": "B"
-   },
-   "dblp": "ics",
-   "year": 2027,
-   "link": "https://klab-ai3.github.io/ics2027/",
-   "prev_link": null,
-   "prev_year": null,
-   "timezone": "AoE",
-   "date": "June 5-8, 2027",
-   "place": "Atlanta, Georgia, USA",
-   "event_start": "2027-06-05",
-   "event_end": "2027-06-08",
-   "status": "open",
-   "estimated_from_year": null,
-   "milestones": [
-    {
-     "key": "abstract_deadline",
-     "label": "Abstract",
-     "time": "2026-12-02T11:59:59Z",
-     "round": 1
-    },
-    {
-     "key": "deadline",
-     "label": "Paper",
-     "time": "2026-12-08T11:59:59Z",
-     "round": 1
-    },
-    {
-     "key": "decision_deadline",
-     "label": "Notification",
-     "time": "2027-03-13T11:59:59Z",
-     "round": 1
-    }
-   ],
-   "history": [
-    {
-     "year": 2023,
-     "deadline": "2023-02-04T11:59:59Z"
-    },
-    {
-     "year": 2024,
-     "deadline": "2024-01-19T11:59:59Z"
-    },
-    {
-     "year": 2025,
-     "deadline": "2025-01-17T11:59:59Z"
-    },
-    {
-     "year": 2026,
-     "deadline": "2025-12-17T11:59:59Z"
-    }
-   ]
-  },
   {
    "id": "isca",
    "title": "ISCA",
@@ -161,6 +99,68 @@
     {
      "year": 2026,
      "deadline": "2025-11-18T11:59:59Z"
+    }
+   ]
+  },
+  {
+   "id": "ics",
+   "title": "ICS",
+   "description": "ACM International Conference on Supercomputing",
+   "category": "Architecture",
+   "tier": "notable",
+   "rank": {
+    "ccf": "B",
+    "core": "A",
+    "thcpl": "B"
+   },
+   "dblp": "ics",
+   "year": 2027,
+   "link": "https://klab-ai3.github.io/ics2027/",
+   "prev_link": null,
+   "prev_year": null,
+   "timezone": "AoE",
+   "date": "June 5-8, 2027",
+   "place": "Atlanta, Georgia, USA",
+   "event_start": "2027-06-05",
+   "event_end": "2027-06-08",
+   "status": "open",
+   "estimated_from_year": null,
+   "milestones": [
+    {
+     "key": "abstract_deadline",
+     "label": "Abstract",
+     "time": "2026-12-02T11:59:59Z",
+     "round": 1
+    },
+    {
+     "key": "deadline",
+     "label": "Paper",
+     "time": "2026-12-08T11:59:59Z",
+     "round": 1
+    },
+    {
+     "key": "decision_deadline",
+     "label": "Notification",
+     "time": "2027-03-13T11:59:59Z",
+     "round": 1
+    }
+   ],
+   "history": [
+    {
+     "year": 2023,
+     "deadline": "2023-02-04T11:59:59Z"
+    },
+    {
+     "year": 2024,
+     "deadline": "2024-01-19T11:59:59Z"
+    },
+    {
+     "year": 2025,
+     "deadline": "2025-01-17T11:59:59Z"
+    },
+    {
+     "year": 2026,
+     "deadline": "2025-12-17T11:59:59Z"
     }
    ]
   },

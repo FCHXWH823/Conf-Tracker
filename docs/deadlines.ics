@@ -7,46 +7,6 @@ X-WR-CALNAME:Conference Deadlines (EDA/Arch/AI)
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ics-2027-1-abstract_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20261202T115959Z
-DURATION:PT1H
-SUMMARY:ICS 2027 Abstract deadline
-DESCRIPTION:ACM International Conference on Supercomputing\nTimezone: AoE\nhttps://klab-ai3.github.io/ics2027/
-CATEGORIES:Architecture
-URL:https://klab-ai3.github.io/ics2027/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ICS 2027 Abstract deadline
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ics-2027-1-deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20261208T115959Z
-DURATION:PT1H
-SUMMARY:ICS 2027 Paper deadline
-DESCRIPTION:ACM International Conference on Supercomputing\nTimezone: AoE\nhttps://klab-ai3.github.io/ics2027/
-CATEGORIES:Architecture
-URL:https://klab-ai3.github.io/ics2027/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ICS 2027 Paper deadline
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ics-2027-1-decision_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20270313T115959Z
-DURATION:PT1H
-SUMMARY:ICS 2027 Notification deadline
-DESCRIPTION:ACM International Conference on Supercomputing\nTimezone: AoE\nhttps://klab-ai3.github.io/ics2027/
-CATEGORIES:Architecture
-URL:https://klab-ai3.github.io/ics2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:isca-2027-1-abstract_deadline@conf-tracker
 DTSTAMP:20000101T000000Z
 DTSTART:20261110T115959Z
@@ -145,6 +105,46 @@ SUMMARY:ISCA 2027 Notification (round 2) deadline
 DESCRIPTION:International Symposium on Computer Architecture\nTimezone: AoE\nhttps://iscaconf.org/isca2027/
 CATEGORIES:Architecture
 URL:https://iscaconf.org/isca2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-2027-1-abstract_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20261202T115959Z
+DURATION:PT1H
+SUMMARY:ICS 2027 Abstract deadline
+DESCRIPTION:ACM International Conference on Supercomputing\nTimezone: AoE\nhttps://klab-ai3.github.io/ics2027/
+CATEGORIES:Architecture
+URL:https://klab-ai3.github.io/ics2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICS 2027 Abstract deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-2027-1-deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20261208T115959Z
+DURATION:PT1H
+SUMMARY:ICS 2027 Paper deadline
+DESCRIPTION:ACM International Conference on Supercomputing\nTimezone: AoE\nhttps://klab-ai3.github.io/ics2027/
+CATEGORIES:Architecture
+URL:https://klab-ai3.github.io/ics2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICS 2027 Paper deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-2027-1-decision_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270313T115959Z
+DURATION:PT1H
+SUMMARY:ICS 2027 Notification deadline
+DESCRIPTION:ACM International Conference on Supercomputing\nTimezone: AoE\nhttps://klab-ai3.github.io/ics2027/
+CATEGORIES:Architecture
+URL:https://klab-ai3.github.io/ics2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:naacl-2027-1-deadline@conf-tracker
