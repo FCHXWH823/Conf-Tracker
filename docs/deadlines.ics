@@ -382,6 +382,56 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sc-2027-1-abstract_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270326T115959Z
+DURATION:PT1H
+SUMMARY:SC 2027 Abstract deadline
+DESCRIPTION:International Conference for High Performance Computing\, Networking\, Storage\, and Analysis\nTimezone: AoE\nhttps://sc27.supercomputing.org/
+CATEGORIES:Architecture
+URL:https://sc27.supercomputing.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SC 2027 Abstract deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-1-deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270402T115959Z
+DURATION:PT1H
+SUMMARY:SC 2027 Paper deadline
+DESCRIPTION:International Conference for High Performance Computing\, Networking\, Storage\, and Analysis\nTimezone: AoE\nhttps://sc27.supercomputing.org/
+CATEGORIES:Architecture
+URL:https://sc27.supercomputing.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SC 2027 Paper deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-1-rebuttal_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270604T115959Z
+DURATION:PT1H
+SUMMARY:SC 2027 Rebuttal deadline
+DESCRIPTION:International Conference for High Performance Computing\, Networking\, Storage\, and Analysis\nTimezone: AoE\nhttps://sc27.supercomputing.org/
+CATEGORIES:Architecture
+URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-1-decision_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270702T115959Z
+DURATION:PT1H
+SUMMARY:SC 2027 Notification deadline
+DESCRIPTION:International Conference for High Performance Computing\, Networking\, Storage\, and Analysis\nTimezone: AoE\nhttps://sc27.supercomputing.org/
+CATEGORIES:Architecture
+URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:colm-2027-1-abstract_deadline@conf-tracker
 DTSTAMP:20000101T000000Z
 DTSTART:20270327T115959Z
@@ -434,34 +484,6 @@ CATEGORIES:Architecture
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:MICRO 2027 Paper deadline (estimated)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-2027-1-abstract_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20270402T115959Z
-DURATION:PT1H
-SUMMARY:SC 2027 Abstract deadline (estimated)
-DESCRIPTION:International Conference for High Performance Computing\, Networking\, Storage\, and Analysis\nTimezone: AoE
-CATEGORIES:Architecture
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SC 2027 Abstract deadline (estimated)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-2027-1-deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20270409T115959Z
-DURATION:PT1H
-SUMMARY:SC 2027 Paper deadline (estimated)
-DESCRIPTION:International Conference for High Performance Computing\, Networking\, Storage\, and Analysis\nTimezone: AoE
-CATEGORIES:Architecture
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SC 2027 Paper deadline (estimated)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

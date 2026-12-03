@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T12:38:12Z",
+ "updated_at": "2026-12-03T12:38:16Z",
  "source": "https://github.com/ccfddl/ccf-deadlines",
  "conferences": [
   {
@@ -544,6 +544,74 @@
    ]
   },
   {
+   "id": "sc",
+   "title": "SC",
+   "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+   "category": "Architecture",
+   "tier": "notable",
+   "rank": {
+    "ccf": "A",
+    "core": "A",
+    "thcpl": "A"
+   },
+   "dblp": "sc",
+   "year": 2027,
+   "link": "https://sc27.supercomputing.org/",
+   "prev_link": null,
+   "prev_year": null,
+   "timezone": "AoE",
+   "date": "November 14-19, 2027",
+   "place": "Denver, Colorado, USA",
+   "event_start": "2027-11-14",
+   "event_end": "2027-11-19",
+   "status": "open",
+   "estimated_from_year": null,
+   "milestones": [
+    {
+     "key": "abstract_deadline",
+     "label": "Abstract",
+     "time": "2027-03-26T11:59:59Z",
+     "round": 1
+    },
+    {
+     "key": "deadline",
+     "label": "Paper",
+     "time": "2027-04-02T11:59:59Z",
+     "round": 1
+    },
+    {
+     "key": "rebuttal_deadline",
+     "label": "Rebuttal",
+     "time": "2027-06-04T11:59:59Z",
+     "round": 1
+    },
+    {
+     "key": "decision_deadline",
+     "label": "Notification",
+     "time": "2027-07-02T11:59:59Z",
+     "round": 1
+    }
+   ],
+   "history": [
+    {
+     "year": 2023,
+     "deadline": "2023-04-07T11:59:59Z"
+    },
+    {
+     "year": 2024,
+     "deadline": "2024-04-03T11:59:59Z"
+    },
+    {
+     "year": 2025,
+     "deadline": "2025-04-15T11:59:59Z"
+    },
+    {
+     "year": 2026,
+     "deadline": "2026-04-09T11:59:59Z"
+    }
+   ]
+  },
+  {
    "id": "colm",
    "title": "COLM",
    "description": "Conference on Language Modeling",
@@ -652,64 +720,6 @@
     {
      "year": 2026,
      "deadline": "2026-04-08T03:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "sc",
-   "title": "SC",
-   "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
-   "category": "Architecture",
-   "tier": "notable",
-   "rank": {
-    "ccf": "A",
-    "core": "A",
-    "thcpl": "A"
-   },
-   "dblp": "sc",
-   "year": 2027,
-   "link": null,
-   "prev_link": "https://sc26.supercomputing.org/",
-   "prev_year": 2026,
-   "timezone": "AoE",
-   "date": null,
-   "place": null,
-   "event_start": null,
-   "event_end": null,
-   "status": "estimated",
-   "estimated_from_year": 2026,
-   "milestones": [
-    {
-     "key": "abstract_deadline",
-     "label": "Abstract",
-     "time": "2027-04-02T11:59:59Z",
-     "round": 1,
-     "estimated": true
-    },
-    {
-     "key": "deadline",
-     "label": "Paper",
-     "time": "2027-04-09T11:59:59Z",
-     "round": 1,
-     "estimated": true
-    }
-   ],
-   "history": [
-    {
-     "year": 2023,
-     "deadline": "2023-04-07T11:59:59Z"
-    },
-    {
-     "year": 2024,
-     "deadline": "2024-04-03T11:59:59Z"
-    },
-    {
-     "year": 2025,
-     "deadline": "2025-04-15T11:59:59Z"
-    },
-    {
-     "year": 2026,
-     "deadline": "2026-04-09T11:59:59Z"
     }
    ]
   },
