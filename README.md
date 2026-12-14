@@ -13,11 +13,10 @@ Automatically updated deadlines for top conferences in **EDA** (DAC, ICCAD, DATE
 <!-- DEADLINES:START -->
 **Live site with countdowns:** https://fchxwh823.github.io/Conf-Tracker/
 
-Top-tier conferences, sorted by next submission deadline (data last changed 2026-12-08; *est.* = projected from the previous edition).
+Top-tier conferences, sorted by next submission deadline (data last changed 2026-12-14; *est.* = projected from the previous edition).
 
 | Area | Conference | CCF | Next | Deadline | Location |
 |---|---|---|---|---|---|
-| Architecture | [ISCA 2027](https://iscaconf.org/isca2027/) | A | Paper (round 2) | 2026-12-13 23:59 AoE | Atlanta, Georgia, USA |
 | AI | [ACL 2027](https://2027.aclweb.org/) | A | Paper | 2027-01-04 23:59 UTC-12 | Kyoto, Japan |
 | AI | [IJCAI 2027](https://2027.ijcai.org/) | B | Abstract | 2027-01-04 23:59 AoE | Kyoto, Japan |
 | AI | [ICML 2027](https://icml.cc/Conferences/2027) | A | Abstract | 2027-01-14 23:59 AoE | Riocentro, Rio de Janeiro, Brazil |
@@ -32,6 +31,7 @@ Top-tier conferences, sorted by next submission deadline (data last changed 2026
 | Architecture | HPCA 2028 <sub>([2027 site](https://conf.researchr.org/home/hpca-2027))</sub> | A | Abstract *(est.)* | 2027-07-24 23:59 AoE |  |
 | EDA | DATE 2028 <sub>([2027 site](https://www.date-conference.com/call-for-papers))</sub> | B | Abstract *(est.)* | 2027-09-13 23:59 AoE |  |
 | AI | ICLR 2028 <sub>([2027 site](https://iclr.cc/Conferences/2027))</sub> | A | Abstract *(est.)* | 2027-09-18 23:59 AoE |  |
+| Architecture | ISCA 2028 <sub>([2027 site](https://iscaconf.org/isca2027/))</sub> | A | Abstract (round 1) *(est.)* | 2027-11-09 23:59 AoE |  |
 | AI | CVPR 2028 <sub>([2027 site](https://cvpr.thecvf.com/Conferences/2027))</sub> | A | Abstract *(est.)* | 2027-11-10 23:59 UTC-12 |  |
 | EDA | DAC 2028 <sub>([2027 site](https://dac.com/2027/authors/call-for-contributions))</sub> | A | Abstract *(est.)* | 2027-11-11 17:00 UTC-8 |  |
 | AI | ECCV 2028 <sub>([2026 site](https://eccv.ecva.net/))</sub> | B | Abstract *(est.)* | 2028-02-26 14:00 UTC-8 |  |
