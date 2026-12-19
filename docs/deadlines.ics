@@ -72,6 +72,16 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:acl-2027-1-rebuttal_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270219T115959Z
+DURATION:PT1H
+SUMMARY:ACL 2027 Rebuttal deadline
+DESCRIPTION:Annual Meeting of the Association for Computational Linguistics\nTimezone: UTC-12\nhttps://2027.aclweb.org/
+CATEGORIES:AI
+URL:https://2027.aclweb.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:acl-2027-1-decision_deadline@conf-tracker
 DTSTAMP:20000101T000000Z
 DTSTART:20270508T115959Z

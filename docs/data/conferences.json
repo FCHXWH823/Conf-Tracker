@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T12:34:44Z",
+ "updated_at": "2026-12-19T00:36:33Z",
  "source": "https://github.com/ccfddl/ccf-deadlines",
  "conferences": [
   {
@@ -102,6 +102,13 @@
      "key": "deadline",
      "label": "Paper",
      "time": "2027-01-05T11:59:59Z",
+     "round": 1,
+     "comment": "ARR Submission"
+    },
+    {
+     "key": "rebuttal_deadline",
+     "label": "Rebuttal",
+     "time": "2027-02-19T11:59:59Z",
      "round": 1,
      "comment": "ARR Submission"
     },
