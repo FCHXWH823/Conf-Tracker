@@ -1,79 +1,7 @@
 {
- "updated_at": "2026-12-23T12:27:01Z",
+ "updated_at": "2026-12-24T12:27:08Z",
  "source": "https://github.com/ccfddl/ccf-deadlines",
  "conferences": [
-  {
-   "id": "naacl",
-   "title": "NAACL",
-   "description": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
-   "category": "AI",
-   "tier": "notable",
-   "rank": {
-    "ccf": "B",
-    "core": "A",
-    "thcpl": "B"
-   },
-   "dblp": "naacl",
-   "year": 2027,
-   "link": "https://2027.naacl.org/",
-   "prev_link": null,
-   "prev_year": null,
-   "timezone": "UTC-12",
-   "date": "June 1-5, 2027",
-   "place": "San Francisco, California, USA",
-   "event_start": "2027-06-01",
-   "event_end": "2027-06-05",
-   "status": "open",
-   "estimated_from_year": null,
-   "milestones": [
-    {
-     "key": "deadline",
-     "label": "Paper (round 1)",
-     "time": "2026-10-13T11:59:59Z",
-     "round": 1,
-     "comment": "ARR Submission"
-    },
-    {
-     "key": "rebuttal_deadline",
-     "label": "Rebuttal (round 1)",
-     "time": "2026-12-01T11:59:59Z",
-     "round": 1,
-     "comment": "ARR Submission"
-    },
-    {
-     "key": "deadline",
-     "label": "Paper (round 2)",
-     "time": "2026-12-24T11:59:59Z",
-     "round": 2,
-     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
-    },
-    {
-     "key": "decision_deadline",
-     "label": "Notification (round 2)",
-     "time": "2027-02-11T11:59:59Z",
-     "round": 2,
-     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
-    }
-   ],
-   "history": [
-    {
-     "year": 2021,
-     "deadline": "2020-11-24T11:59:59Z"
-    },
-    {
-     "year": 2022,
-     "deadline": "2022-01-16T11:59:59Z"
-    },
-    {
-     "year": 2024,
-     "deadline": "2023-12-16T11:59:59Z"
-    },
-    {
-     "year": 2025,
-     "deadline": "2024-10-16T11:59:59Z"
-    }
-   ]
-  },
   {
    "id": "acl",
    "title": "ACL",
@@ -1463,6 +1391,82 @@
     {
      "year": 2027,
      "deadline": "2026-10-09T11:59:59Z"
+    }
+   ]
+  },
+  {
+   "id": "naacl",
+   "title": "NAACL",
+   "description": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+   "category": "AI",
+   "tier": "notable",
+   "rank": {
+    "ccf": "B",
+    "core": "A",
+    "thcpl": "B"
+   },
+   "dblp": "naacl",
+   "year": 2028,
+   "link": null,
+   "prev_link": "https://2027.naacl.org/",
+   "prev_year": 2027,
+   "timezone": "UTC-12",
+   "date": null,
+   "place": null,
+   "event_start": null,
+   "event_end": null,
+   "status": "estimated",
+   "estimated_from_year": 2027,
+   "milestones": [
+    {
+     "key": "deadline",
+     "label": "Paper (round 1)",
+     "time": "2027-10-13T11:59:59Z",
+     "round": 1,
+     "comment": "ARR Submission",
+     "estimated": true
+    },
+    {
+     "key": "rebuttal_deadline",
+     "label": "Rebuttal (round 1)",
+     "time": "2027-12-01T11:59:59Z",
+     "round": 1,
+     "comment": "ARR Submission",
+     "estimated": true
+    },
+    {
+     "key": "deadline",
+     "label": "Paper (round 2)",
+     "time": "2027-12-24T11:59:59Z",
+     "round": 2,
+     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only",
+     "estimated": true
+    },
+    {
+     "key": "decision_deadline",
+     "label": "Notification (round 2)",
+     "time": "2028-02-11T11:59:59Z",
+     "round": 2,
+     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only",
+     "estimated": true
+    }
+   ],
+   "history": [
+    {
+     "year": 2022,
+     "deadline": "2022-01-16T11:59:59Z"
+    },
+    {
+     "year": 2024,
+     "deadline": "2023-12-16T11:59:59Z"
+    },
+    {
+     "year": 2025,
+     "deadline": "2024-10-16T11:59:59Z"
+    },
+    {
+     "year": 2027,
+     "deadline": "2026-10-13T11:59:59Z"
     }
    ]
   },

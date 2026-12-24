@@ -7,56 +7,6 @@ X-WR-CALNAME:Conference Deadlines (EDA/Arch/AI)
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:naacl-2027-1-deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20261013T115959Z
-DURATION:PT1H
-SUMMARY:NAACL 2027 Paper (round 1) deadline
-DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12\nhttps://2027.naacl.org/
-CATEGORIES:AI
-URL:https://2027.naacl.org/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:NAACL 2027 Paper (round 1) deadline
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:naacl-2027-1-rebuttal_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20261201T115959Z
-DURATION:PT1H
-SUMMARY:NAACL 2027 Rebuttal (round 1) deadline
-DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12\nhttps://2027.naacl.org/
-CATEGORIES:AI
-URL:https://2027.naacl.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:naacl-2027-2-deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20261224T115959Z
-DURATION:PT1H
-SUMMARY:NAACL 2027 Paper (round 2) deadline
-DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12\nhttps://2027.naacl.org/
-CATEGORIES:AI
-URL:https://2027.naacl.org/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:NAACL 2027 Paper (round 2) deadline
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:naacl-2027-2-decision_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20270211T115959Z
-DURATION:PT1H
-SUMMARY:NAACL 2027 Notification (round 2) deadline
-DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12\nhttps://2027.naacl.org/
-CATEGORIES:AI
-URL:https://2027.naacl.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:acl-2027-1-deadline@conf-tracker
 DTSTAMP:20000101T000000Z
 DTSTART:20270105T115959Z
@@ -903,6 +853,52 @@ DURATION:PT1H
 SUMMARY:FPGA 2028 Notification deadline (estimated)
 DESCRIPTION:ACM/SIGDA International Symposium on Field-Programmable Gate Arrays\nTimezone: UTC-12
 CATEGORIES:EDA
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2028-1-deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20271013T115959Z
+DURATION:PT1H
+SUMMARY:NAACL 2028 Paper (round 1) deadline (estimated)
+DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12
+CATEGORIES:AI
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAACL 2028 Paper (round 1) deadline (estimated)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2028-1-rebuttal_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20271201T115959Z
+DURATION:PT1H
+SUMMARY:NAACL 2028 Rebuttal (round 1) deadline (estimated)
+DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12
+CATEGORIES:AI
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2028-2-deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20271224T115959Z
+DURATION:PT1H
+SUMMARY:NAACL 2028 Paper (round 2) deadline (estimated)
+DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12
+CATEGORIES:AI
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAACL 2028 Paper (round 2) deadline (estimated)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2028-2-decision_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20280211T115959Z
+DURATION:PT1H
+SUMMARY:NAACL 2028 Notification (round 2) deadline (estimated)
+DESCRIPTION:The Annual Conference of the North American Chapter of the Association for Computational Linguistics\nTimezone: UTC-12
+CATEGORIES:AI
 END:VEVENT
 BEGIN:VEVENT
 UID:isca-2028-1-abstract_deadline@conf-tracker
