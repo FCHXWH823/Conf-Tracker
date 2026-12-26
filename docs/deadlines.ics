@@ -182,6 +182,106 @@ CATEGORIES:AI
 URL:https://icml.cc/Conferences/2027
 END:VEVENT
 BEGIN:VEVENT
+UID:kdd-2027-1-abstract_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20260720T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Abstract (round 1) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGKDD 2027 Abstract (round 1) deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-1-deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20260727T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Paper (round 1) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGKDD 2027 Paper (round 1) deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-1-rebuttal_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20261014T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Rebuttal (round 1) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-1-decision_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20261115T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Notification (round 1) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-2-abstract_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270119T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Abstract (round 2) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGKDD 2027 Abstract (round 2) deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-2-deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270126T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Paper (round 2) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGKDD 2027 Paper (round 2) deadline
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-2-rebuttal_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270405T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Rebuttal (round 2) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-2-decision_deadline@conf-tracker
+DTSTAMP:20000101T000000Z
+DTSTART:20270504T115959Z
+DURATION:PT1H
+SUMMARY:SIGKDD 2027 Notification (round 2) deadline
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE\nhttps://kdd2027.kdd.org/
+CATEGORIES:AI
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:iccv-2027-1-abstract_deadline@conf-tracker
 DTSTAMP:20000101T000000Z
 DTSTART:20270305T115959Z
@@ -549,52 +649,6 @@ DURATION:PT1H
 SUMMARY:ASP-DAC 2028 Notification deadline (estimated)
 DESCRIPTION:Asia and South Pacific Design Automation Conference\nTimezone: AoE
 CATEGORIES:EDA
-END:VEVENT
-BEGIN:VEVENT
-UID:kdd-2028-1-abstract_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20270720T115959Z
-DURATION:PT1H
-SUMMARY:SIGKDD 2028 Abstract deadline (estimated)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE
-CATEGORIES:AI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SIGKDD 2028 Abstract deadline (estimated)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:kdd-2028-1-deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20270727T115959Z
-DURATION:PT1H
-SUMMARY:SIGKDD 2028 Paper deadline (estimated)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE
-CATEGORIES:AI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SIGKDD 2028 Paper deadline (estimated)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:kdd-2028-1-rebuttal_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20271014T115959Z
-DURATION:PT1H
-SUMMARY:SIGKDD 2028 Rebuttal deadline (estimated)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE
-CATEGORIES:AI
-END:VEVENT
-BEGIN:VEVENT
-UID:kdd-2028-1-decision_deadline@conf-tracker
-DTSTAMP:20000101T000000Z
-DTSTART:20271115T115959Z
-DURATION:PT1H
-SUMMARY:SIGKDD 2028 Notification deadline (estimated)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nTimezone: AoE
-CATEGORIES:AI
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2028-1-abstract_deadline@conf-tracker

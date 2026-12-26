@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T12:27:08Z",
+ "updated_at": "2026-12-26T00:37:57Z",
  "source": "https://github.com/ccfddl/ccf-deadlines",
  "conferences": [
   {
@@ -266,6 +266,106 @@
     {
      "year": 2026,
      "deadline": "2026-01-29T11:59:59Z"
+    }
+   ]
+  },
+  {
+   "id": "kdd",
+   "title": "SIGKDD",
+   "description": "ACM Knowledge Discovery and Data Mining",
+   "category": "AI",
+   "tier": "top",
+   "rank": {
+    "ccf": "A",
+    "core": "A*",
+    "thcpl": "A"
+   },
+   "dblp": "kdd",
+   "year": 2027,
+   "link": "https://kdd2027.kdd.org/",
+   "prev_link": null,
+   "prev_year": null,
+   "timezone": "AoE",
+   "date": "August 1-5, 2027",
+   "place": "San Jose, California, USA",
+   "event_start": "2027-08-01",
+   "event_end": "2027-08-05",
+   "status": "open",
+   "estimated_from_year": null,
+   "milestones": [
+    {
+     "key": "abstract_deadline",
+     "label": "Abstract (round 1)",
+     "time": "2026-07-20T11:59:59Z",
+     "round": 1,
+     "comment": "1st round of 2 total rounds"
+    },
+    {
+     "key": "deadline",
+     "label": "Paper (round 1)",
+     "time": "2026-07-27T11:59:59Z",
+     "round": 1,
+     "comment": "1st round of 2 total rounds"
+    },
+    {
+     "key": "rebuttal_deadline",
+     "label": "Rebuttal (round 1)",
+     "time": "2026-10-14T11:59:59Z",
+     "round": 1,
+     "comment": "1st round of 2 total rounds"
+    },
+    {
+     "key": "decision_deadline",
+     "label": "Notification (round 1)",
+     "time": "2026-11-15T11:59:59Z",
+     "round": 1,
+     "comment": "1st round of 2 total rounds"
+    },
+    {
+     "key": "abstract_deadline",
+     "label": "Abstract (round 2)",
+     "time": "2027-01-19T11:59:59Z",
+     "round": 2,
+     "comment": "2nd round of 2 total rounds"
+    },
+    {
+     "key": "deadline",
+     "label": "Paper (round 2)",
+     "time": "2027-01-26T11:59:59Z",
+     "round": 2,
+     "comment": "2nd round of 2 total rounds"
+    },
+    {
+     "key": "rebuttal_deadline",
+     "label": "Rebuttal (round 2)",
+     "time": "2027-04-05T11:59:59Z",
+     "round": 2,
+     "comment": "2nd round of 2 total rounds"
+    },
+    {
+     "key": "decision_deadline",
+     "label": "Notification (round 2)",
+     "time": "2027-05-04T11:59:59Z",
+     "round": 2,
+     "comment": "2nd round of 2 total rounds"
+    }
+   ],
+   "history": [
+    {
+     "year": 2023,
+     "deadline": "2023-02-03T11:59:59Z"
+    },
+    {
+     "year": 2024,
+     "deadline": "2024-02-09T11:59:59Z"
+    },
+    {
+     "year": 2025,
+     "deadline": "2024-08-09T11:59:59Z"
+    },
+    {
+     "year": 2026,
+     "deadline": "2025-08-01T11:59:59Z"
     }
    ]
   },
@@ -899,82 +999,6 @@
     {
      "year": 2027,
      "deadline": "2026-07-19T05:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "kdd",
-   "title": "SIGKDD",
-   "description": "ACM Knowledge Discovery and Data Mining",
-   "category": "AI",
-   "tier": "top",
-   "rank": {
-    "ccf": "A",
-    "core": "A*",
-    "thcpl": "A"
-   },
-   "dblp": "kdd",
-   "year": 2028,
-   "link": null,
-   "prev_link": "https://kdd2027.kdd.org/",
-   "prev_year": 2027,
-   "timezone": "AoE",
-   "date": null,
-   "place": null,
-   "event_start": null,
-   "event_end": null,
-   "status": "estimated",
-   "estimated_from_year": 2027,
-   "milestones": [
-    {
-     "key": "abstract_deadline",
-     "label": "Abstract",
-     "time": "2027-07-20T11:59:59Z",
-     "round": 1,
-     "comment": "1st round of 2 total rounds",
-     "estimated": true
-    },
-    {
-     "key": "deadline",
-     "label": "Paper",
-     "time": "2027-07-27T11:59:59Z",
-     "round": 1,
-     "comment": "1st round of 2 total rounds",
-     "estimated": true
-    },
-    {
-     "key": "rebuttal_deadline",
-     "label": "Rebuttal",
-     "time": "2027-10-14T11:59:59Z",
-     "round": 1,
-     "comment": "1st round of 2 total rounds",
-     "estimated": true
-    },
-    {
-     "key": "decision_deadline",
-     "label": "Notification",
-     "time": "2027-11-15T11:59:59Z",
-     "round": 1,
-     "comment": "1st round of 2 total rounds",
-     "estimated": true
-    }
-   ],
-   "history": [
-    {
-     "year": 2024,
-     "deadline": "2024-02-09T11:59:59Z"
-    },
-    {
-     "year": 2025,
-     "deadline": "2024-08-09T11:59:59Z"
-    },
-    {
-     "year": 2026,
-     "deadline": "2025-08-01T11:59:59Z"
-    },
-    {
-     "year": 2027,
-     "deadline": "2026-07-27T11:59:59Z"
     }
    ]
   },
